@@ -16,69 +16,45 @@ body {
     flex-direction: column;
 }
 
-.navbar {
+.app-header {
     background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
-    padding: 1rem 2rem;
+    padding: 2rem 0;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    position: sticky;
-    top: 0;
-    z-index: 100;
+    text-align: center;
 }
 
-.nav-brand h1 {
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+.app-title {
     color: white;
-    font-size: 1.8rem;
+    font-size: 2.5rem;
     font-weight: 700;
+    margin-bottom: 0.5rem;
 }
 
-.nav-links {
-    display: flex;
-    gap: 1rem;
+.app-subtitle {
+    color: rgba(255, 255, 255, 0.9);
+    font-size: 1.2rem;
+    font-weight: 400;
 }
 
-.nav-link {
-    background: rgba(255, 255, 255, 0.1);
-    color: white;
-    border: 2px solid transparent;
-    padding: 0.7rem 1.5rem;
-    border-radius: 8px;
-    font-size: 1rem;
-    font-weight: 600;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    backdrop-filter: blur(10px);
-}
-
-.nav-link:hover {
-    background: rgba(255, 255, 255, 0.2);
-    transform: translateY(-2px);
-}
-
-.nav-link.active {
-    background: white;
-    color: #667eea;
-    border-color: white;
-}
-
-.main-content {
+.app-main {
     flex: 1;
     padding: 2rem;
 }
 
-.home-section {
+.hero-section {
     max-width: 1200px;
     margin: 0 auto;
-}
-
-.hero {
     text-align: center;
     padding: 3rem 2rem;
 }
 
-.hero h2 {
+.hero-content h2 {
     font-size: 2.5rem;
     color: #2d3748;
     margin-bottom: 1rem;
@@ -88,17 +64,21 @@ body {
     background-clip: text;
 }
 
-.hero>p {
+.hero-content > p {
     font-size: 1.2rem;
     color: #4a5568;
     margin-bottom: 3rem;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
 }
 
 .features-grid {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
     gap: 2rem;
-    margin-top: 3rem;
+    margin: 3rem 0;
 }
 
 .feature-card {
@@ -132,6 +112,53 @@ body {
     line-height: 1.6;
 }
 
+.cta-button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border: none;
+    padding: 1rem 2rem;
+    border-radius: 12px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.4);
+}
+
+.microfrontend-section {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.section-header h3 {
+    font-size: 2rem;
+    color: #2d3748;
+    margin-bottom: 0.5rem;
+}
+
+.section-header p {
+    color: #718096;
+    font-size: 1.1rem;
+}
+
+.microfrontend-container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
 .loading-container {
     display: flex;
     flex-direction: column;
@@ -141,7 +168,7 @@ body {
     gap: 1rem;
 }
 
-.spinner {
+.loading-spinner {
     width: 50px;
     height: 50px;
     border: 4px solid rgba(102, 126, 234, 0.2);
@@ -162,7 +189,7 @@ body {
     font-weight: 500;
 }
 
-.footer {
+.app-footer {
     background: #2d3748;
     color: white;
     text-align: center;
@@ -170,6 +197,25 @@ body {
     margin-top: auto;
 }
 
-.footer p {
+.app-footer p {
     opacity: 0.9;
+}
+
+@media (max-width: 768px) {
+    .app-title {
+        font-size: 2rem;
+    }
+    
+    .hero-content h2 {
+        font-size: 2rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+        gap: 1.5rem;
+    }
+    
+    .hero-section {
+        padding: 2rem 1rem;
+    }
 }
