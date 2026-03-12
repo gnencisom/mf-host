@@ -2,7 +2,7 @@ import React, { Suspense, lazy } from 'react';
 import './App.css';
 
 // @ts-ignore - Module Federation remote
-const ClientesApp = lazy(() => import('Clientes/ClientesApp'));
+const ClientesApp = lazy(() => import('clientes/ClientesApp'));
 
 const App: React.FC = () => {
   const [showClientes, setShowClientes] = React.useState(false);
@@ -28,7 +28,7 @@ const App: React.FC = () => {
               Este es el microfrontend host que puede cargar dinámicamente otros microfrontends.
               Explora la arquitectura de microfrontends haciendo clic en el botón de abajo.
             </p>
-            
+
             <div className="features-grid">
               <div className="feature-card">
                 <div className="feature-icon">⚡</div>
@@ -47,7 +47,7 @@ const App: React.FC = () => {
               </div>
             </div>
 
-            <button 
+            <button
               className="cta-button"
               onClick={() => setShowClientes(!showClientes)}
             >
